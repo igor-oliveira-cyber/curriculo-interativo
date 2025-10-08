@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Currículo Interativo - Igor Olivera</title>
+</head>
+<body>
+  <header>
+    <h1>Igor Oliveira</h1>
+    <p>Desenvolvedor Front-End | UX/UI Designer</p>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>Sobre Mim</h2>
+    <img src="perfil.jpeg" alt="Foto de perfil" width="200">
+    <p>Sou um desenvolvedor apaixonado por criar experiências digitais incríveis. Tenho experiência em HTML, CSS, JavaScript e design responsivo.</p>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projeto" onclick="mostrarDetalhes('projeto1')">
+      <h3>Projeto 1</h3>
+      <p>Um site responsivo usando HTML, CSS e JS.</p>
+    </div>
+    <div id="projeto1" class="detalhes" style="display: none;">
+      <p>Detalhes completos do projeto 1...</p>
+      <a href="https://github.com/seuusuario/projeto1" target="_blank">Ver no GitHub</a>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Email: <a href="mailto:seunome@email.com">oligor660@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/igor-oliveira-cyber" target="_blank">igor-oliveira-cyber</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/seulinkedin" target="_blank">seulinkedin</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Igor Oliveira. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
